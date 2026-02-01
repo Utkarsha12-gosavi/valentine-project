@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be My Valentine 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffd6e8, #ffeef6);
+      font-family: 'Comic Sans MS', cursive;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 25px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      width: 320px;
+    }
+    h1 {
+      color: #ff4d88;
+      margin-bottom: 15px;
+    }
+    img {
+      width: 180px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    .buttons { position: relative; height: 80px; }
+    button {
+      padding: 10px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    #yesBtn {
+      background-color: #ff4d88;
+      color: white;
+    }
+    #yesBtn:hover { background-color: #ff1f6a; }
+    #noBtn {
+      background-color: #cccccc;
+      color: black;
+      position: absolute;
+      left: 120px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Will you be my Valentine? 💘</h1>
+
+    <img src="C:\Users\Computer HuB\Desktop\1a6b944020ba0b08fe51d1cf28b8dcfd.jpg" alt="Cute Anime Couple">
+
+    <div class="buttons">
+      <button id="yesBtn" onclick="yesClicked()">Yes 💖</button>
+      <button id="noBtn" onmouseover="moveNo()">No 🙈</button>
+    </div>
+  </div>
+
+  <script>
+    function moveNo() {
+      const noBtn = document.getElementById("noBtn");
+      const x = Math.random() * 200;
+      const y = Math.random() * 50;
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    }
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="
+          display:flex;
+          flex-direction:column;
+          justify-content:center;
+          align-items:center;
+          height:100vh;
+          background:#ffd6e8;
+          font-family:'Comic Sans MS', cursive;
+          text-align:center;">
+          <h1 style="color:#ff4d88;">YAY!!! 💖😻</h1>
+          <p>You made my heart so happy!</p>
+          <img src="C:\Users\Computer HuB\Desktop\its for html\images (1).jpg" style="width:50px;border-radius:5px;">
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
